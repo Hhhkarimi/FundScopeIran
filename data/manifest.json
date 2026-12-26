@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T05:00:09.366Z",
-  "rowCount": 357,
+  "generatedAt": "2026-12-26T16:50:17.050Z",
+  "rowCount": 391,
   "sourceStatus": {
     "fipiran": "degraded",
     "tsetmc": "degraded",
@@ -12,16 +12,16 @@
     "errors": [],
     "warnings": [],
     "metrics": {
-      "rowCount": 357,
+      "rowCount": 391,
       "duplicateRegNos": 0,
-      "navCoveragePct": 94.4,
+      "navCoveragePct": 94.9,
       "marketCoveragePct": 100,
-      "assetCoveragePct": 97.2,
+      "assetCoveragePct": 93.4,
       "insCodeCoveragePct": 0
     }
   },
   "files": {
-    "funds-latest.json": "b77e41815a4e8e9c734fef9f21ad9c685ed0f7d6f5f8ea836b2f12d6d3b01616",
-    "funds-latest.csv": "1c4197853447d5702d7311106f1d15c78d020807284832b8661de81a61009996"
+    "funds-latest.json": "5cc8cf18951aea72cf1bea6c4f5daee8bc5e822287976543134bdfee80152a3a",
+    "funds-latest.csv": "6688de7ee88359bf820c08bc7ed59bcb3a52f40240ca705da0cfe9192e5cc848"
   }
 }
