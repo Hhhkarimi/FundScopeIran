@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T16:50:17.050Z",
+  "generatedAt": "2026-12-27T17:21:33.006Z",
   "rowCount": 391,
   "sourceStatus": {
     "fipiran": "degraded",
@@ -21,7 +21,7 @@
     }
   },
   "files": {
-    "funds-latest.json": "5cc8cf18951aea72cf1bea6c4f5daee8bc5e822287976543134bdfee80152a3a",
-    "funds-latest.csv": "6688de7ee88359bf820c08bc7ed59bcb3a52f40240ca705da0cfe9192e5cc848"
+    "funds-latest.json": "4d87011a0d221a2044beec5e883de51a6ddc9d291911396a97a08dcd43a1ff0b",
+    "funds-latest.csv": "239ff8facf6d9a80f0544eab9fa3e9c41f1b2b0be8e25769de473112260f10fc"
   }
 }
